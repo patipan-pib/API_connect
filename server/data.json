@@ -1,0 +1,24 @@
+[
+    {
+        "name": "Green Apple",
+        "price": 11,
+        "stock": 90
+    },
+    {
+        "id": 3,
+        "name": "Orange",
+        "price": 8,
+        "stock": 120
+    },
+    {
+        "id": 4,
+        "name": "Mango",
+        "price": 15,
+        "stock": 80
+    },
+    {
+        "name": "Grapes",
+        "price": 12,
+        "stock": 50
+    }
+]
